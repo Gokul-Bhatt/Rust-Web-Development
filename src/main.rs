@@ -2,7 +2,6 @@ use std::io::{Error, ErrorKind};
 use std::str::FromStr;
 use warp::Filter;
 
-// Question structure
 #[derive(Debug)]
 struct Question {
     id: QuestionId,
@@ -11,11 +10,9 @@ struct Question {
     tags: Option<Vec<String>>,
 }
 
-// QuestionId structure
 #[derive(Debug)]
 struct QuestionId(String);
 
-// Constructor for Question
 impl Question {
     fn new(id: QuestionId, title: String, content: String, tags: Option<Vec<String>>) -> Self {
         Question {
@@ -27,7 +24,6 @@ impl Question {
     }
 }
 
-// Implement FromStr for QuestionId
 impl FromStr for QuestionId {
     type Err = std::io::Error;
 
@@ -39,7 +35,6 @@ impl FromStr for QuestionId {
     }
 }
 
-// Start the server
 #[tokio::main]
 async fn main() {
     let hello = warp::get().map(|| "Hello, World!");
