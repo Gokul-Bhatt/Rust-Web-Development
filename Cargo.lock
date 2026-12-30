@@ -214,6 +214,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "handle-errors"
+version = "0.1.0"
+dependencies = [
+ "warp",
+]
+
+[[package]]
 name = "hashbrown"
 version = "0.17.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -557,6 +564,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "practical-rust-book"
+version = "0.1.0"
+dependencies = [
+ "handle-errors",
+ "serde",
+ "serde_json",
+ "tokio",
+ "warp",
+]
+
+[[package]]
 name = "proc-macro2"
 version = "1.0.109"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -681,16 +699,6 @@ dependencies = [
  "itoa",
  "ryu",
  "serde",
-]
-
-[[package]]
-name = "server"
-version = "0.1.0"
-dependencies = [
- "serde",
- "serde_json",
- "tokio",
- "warp",
 ]
 
 [[package]]
