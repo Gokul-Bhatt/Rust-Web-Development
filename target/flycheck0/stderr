@@ -1,2 +1,11 @@
     Checking practical-rust-book v0.1.0 (C:\Users\asus\Desktop\Rust Web Development\server)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.84s
+warning: unused dependency `env_logger`
+  --> Cargo.toml:15:1
+   |
+15 | env_logger = "0.9"
+   | ^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `env_logger`
+warning: `practical-rust-book` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 19.34s
